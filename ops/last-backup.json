@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "created_at_utc": "20261224T230741Z",
-  "ciphertext_sha256": "8911f077b67015b56228fea28374d5e2a4e4249807daf60fd04d5c7ab44cfd2b",
-  "draft_release_id": 496702785,
+  "created_at_utc": "20261225T230508Z",
+  "ciphertext_sha256": "9ae4f1be500aff82ba9ccafe1853564cd0613e8a0859e6038f533342bf5f62e5",
+  "draft_release_id": 497811601,
   "verified_restore": true
 }
